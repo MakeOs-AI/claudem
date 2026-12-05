@@ -1,0 +1,58 @@
+{
+  "name": "@makeos-ai/claudem",
+  "version": "1.1.0",
+  "description": "Manage multiple Claude Code settings profiles and launch Claude with any of them",
+  "type": "module",
+  "bin": {
+    "claudem": "bin/claudem.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "README.zh-CN.md",
+    "CONTRIBUTING.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint .",
+    "check": "npm run lint && npm test"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "anthropic",
+    "cli",
+    "settings",
+    "profile",
+    "config",
+    "configuration-manager"
+  ],
+  "author": "kaelthor",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/makeos-ai/claudem.git"
+  },
+  "bugs": {
+    "url": "https://github.com/makeos-ai/claudem/issues"
+  },
+  "homepage": "https://github.com/makeos-ai/claudem#readme",
+  "dependencies": {
+    "@inquirer/prompts": "^7.5.1",
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0"
+  },
+  "engines": {
+    "node": ">=18.18"
+  }
+}
