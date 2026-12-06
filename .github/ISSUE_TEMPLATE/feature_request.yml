@@ -1,0 +1,33 @@
+name: Feature request / 功能建议
+description: Suggest an improvement or new capability for claudem / 为 claudem 提出改进或新功能建议
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe the use case before proposing a specific implementation. / 请先说明使用场景，再提出具体实现方案。
+
+        Do not include tokens, passwords, API keys, or private profile data. For an unpatched security vulnerability, use [private vulnerability reporting](https://github.com/MakeOs-AI/claudem/security/advisories/new) instead of this public form.
+        请勿包含 Token、密码、API Key 或个人配置数据。未修复的安全漏洞请使用[私密漏洞报告](https://github.com/MakeOs-AI/claudem/security/advisories/new)，不要使用此公开表单。
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case / 问题或使用场景
+      description: What are you trying to accomplish, and what is difficult today? / 你想完成什么？目前遇到了什么困难？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change / 建议方案
+      description: Describe the behavior you would like to see. / 描述你希望看到的行为。
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered / 已考虑的替代方案
+      description: Describe any workarounds or alternative designs you considered. / 描述你考虑过的临时办法或其他设计。
+    validations:
+      required: false

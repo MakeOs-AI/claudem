@@ -4,3 +4,16 @@ node_modules/
 *.tgz
 .eslintcache
 coverage/
+
+# Local environment files and credentials
+.env
+.env.*
+!.env.example
+.claudem/
+.claude/settings.local.json
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.bak

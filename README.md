@@ -6,6 +6,8 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
+[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Support](SUPPORT.md)
+
 Manage multiple Claude Code settings profiles and launch Claude with any of them.
 
 If you switch between `~/.claude/settings.json` variants — a proxy endpoint, a different auth token, a stricter permission set — `claudem` keeps each one as a named profile and starts Claude with `--settings <profile>`.
