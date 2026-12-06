@@ -43,7 +43,7 @@
   },
   "homepage": "https://github.com/makeos-ai/claudem#readme",
   "dependencies": {
-    "@inquirer/prompts": "^7.5.1",
+    "@inquirer/prompts": "^8.8.1",
     "chalk": "^5.4.1",
     "commander": "^13.1.0"
   },
