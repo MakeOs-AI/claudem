@@ -6,6 +6,8 @@
 
 [English](README.md) · **简体中文**
 
+[参与贡献](CONTRIBUTING.md) · [安全政策](SECURITY.md) · [获取支持](SUPPORT.md)
+
 Claude Code 多配置管理 CLI。
 
 如果你在几份 `~/.claude/settings.json` 之间来回切换——不同的中转地址、不同的 token、不同的权限集——`claudem` 把它们各自保存成一个具名配置，并用 `--settings <配置>` 启动 Claude。

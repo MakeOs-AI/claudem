@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability / 安全漏洞
+    url: https://github.com/MakeOs-AI/claudem/security/advisories/new
+    about: Report unpatched vulnerabilities privately instead of opening a public Issue. / 未修复漏洞请私密报告，不要创建公开 Issue。
