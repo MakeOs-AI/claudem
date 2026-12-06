@@ -10,7 +10,7 @@ set -euo pipefail
 
 REPO_SLUG="makeos-ai/claudem"
 GIT_SPEC="github:${REPO_SLUG}"
-MIN_NODE_MAJOR=18
+NODE_REQUIREMENT="22.13+ 或 24+"
 
 cyan()   { printf '\033[36m%s\033[0m\n' "$*"; }
 green()  { printf '\033[32m%s\033[0m\n' "$*"; }
@@ -21,7 +21,7 @@ cyan "==> 检查环境"
 
 if ! command -v node >/dev/null 2>&1; then
   red "✗ 未找到 Node.js"
-  echo "  请先安装 Node.js ${MIN_NODE_MAJOR}+：https://nodejs.org/zh-cn/download"
+  echo "  请先安装 Node.js ${NODE_REQUIREMENT}：https://nodejs.org/zh-cn/download"
   echo "  或使用 nvm：https://github.com/nvm-sh/nvm"
   exit 1
 fi
@@ -31,9 +31,8 @@ if ! command -v npm >/dev/null 2>&1; then
   exit 1
 fi
 
-NODE_MAJOR="$(node -p 'process.versions.node.split(".")[0]')"
-if [ "$NODE_MAJOR" -lt "$MIN_NODE_MAJOR" ]; then
-  red "✗ Node.js 版本过低：$(node -v)，需要 >= ${MIN_NODE_MAJOR}"
+if ! node -e 'const [major, minor] = process.versions.node.split(".").map(Number); process.exit((major === 22 && minor >= 13) || major >= 24 ? 0 : 1)'; then
+  red "✗ Node.js 版本不受支持：$(node -v)，需要 ${NODE_REQUIREMENT}"
   exit 1
 fi
 

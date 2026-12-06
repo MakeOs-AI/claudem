@@ -8,7 +8,7 @@
 
 $ErrorActionPreference = "Stop"
 $GitSpec = "github:makeos-ai/claudem"
-$MinNodeMajor = 18
+$NodeRequirement = "22.13+ 或 24+"
 
 function Write-Step($msg) { Write-Host "==> $msg" -ForegroundColor Cyan }
 function Write-Ok($msg)   { Write-Host "  $msg" -ForegroundColor Green }
@@ -17,7 +17,7 @@ Write-Step "检查环境"
 
 if (-not (Get-Command node -ErrorAction SilentlyContinue)) {
     Write-Host "✗ 未找到 Node.js" -ForegroundColor Red
-    Write-Host "  请先安装 Node.js $MinNodeMajor+：https://nodejs.org/zh-cn/download"
+    Write-Host "  请先安装 Node.js $NodeRequirement：https://nodejs.org/zh-cn/download"
     exit 1
 }
 
@@ -27,9 +27,9 @@ if (-not (Get-Command npm -ErrorAction SilentlyContinue)) {
 }
 
 $nodeVersion = node -p "process.version"
-$nodeMajor = [int](node -p "process.versions.node.split('.')[0]")
-if ($nodeMajor -lt $MinNodeMajor) {
-    Write-Host "✗ Node.js 版本过低：$nodeVersion，需要 >= $MinNodeMajor" -ForegroundColor Red
+$nodeSupported = node -p "const [major, minor] = process.versions.node.split('.').map(Number); (major === 22 && minor >= 13) || major >= 24"
+if ($nodeSupported -ne "true") {
+    Write-Host "✗ Node.js 版本不受支持：$nodeVersion，需要 $NodeRequirement" -ForegroundColor Red
     exit 1
 }
 

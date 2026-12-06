@@ -32,7 +32,7 @@ claudem config --list # inspect and edit profiles
 npm install -g @makeos-ai/claudem
 ```
 
-Requires Node.js 18.18+ and a working `claude` CLI.
+Requires Node.js 22.13+ (22.x) or 24+, and a working `claude` CLI.
 
 <details>
 <summary>Other install methods</summary>
