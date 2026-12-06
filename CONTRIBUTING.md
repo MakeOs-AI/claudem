@@ -4,7 +4,7 @@ Thanks for taking a look at `claudem`.
 
 ## Before you start
 
-- Use Node.js **18.18 or newer** and npm.
+- Use Node.js **22.13+ (22.x) or 24+** and npm.
 - For usage help, bug reports, and feature requests, see [SUPPORT.md](SUPPORT.md).
 - For an unpatched security vulnerability, do not open a public Issue or PR. Follow [SECURITY.md](SECURITY.md) instead.
 
@@ -61,7 +61,7 @@ There is no CLA to sign. Please only submit work you have the right to license t
 
 ## 开始之前
 
-- 使用 Node.js **18.18 或更高版本**以及 npm。
+- 使用 Node.js **22.x（至少 22.13.0）或 24+** 以及 npm。
 - 使用帮助、问题报告和功能建议请查看 [SUPPORT.md](SUPPORT.md)。
 - 对于尚未修复的安全漏洞，请不要创建公开 Issue 或 PR，请按照 [SECURITY.md](SECURITY.md) 报告。
 

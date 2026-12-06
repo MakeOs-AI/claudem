@@ -32,7 +32,7 @@ claudem config --list # 查看并管理所有配置
 npm install -g @makeos-ai/claudem
 ```
 
-需要 Node.js 18.18+，以及可用的 `claude` CLI。
+需要 Node.js 22.x（至少 22.13.0）或 24+，以及可用的 `claude` CLI。
 
 <details>
 <summary>其它安装方式</summary>
